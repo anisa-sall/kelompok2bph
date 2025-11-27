@@ -1,0 +1,1 @@
+Sistem ini dibuat untuk membantu pengguna melakukan booking service secara mandiri dengan mudah dimanapun dan kapanpun. 
